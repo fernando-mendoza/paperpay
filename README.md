@@ -2,6 +2,11 @@
 
 # PaperPay
 
+> [!WARNING]
+> **Repositorio archivado el 7 de diciembre de 2026.** Este fork se creó solo para el Ship It: Builder Challenge de BAF (23 al 27 de noviembre de 2026) y ya no se mantiene. El repositorio oficial de PaperPay es **[josecadenax/paperpay](https://github.com/josecadenax/paperpay)**.
+>
+> El backend que servía a este fork se reemplazó por el del repositorio oficial. Por eso el pago por contrato, los regalos, los referidos y la bóveda que se describen abajo ya no funcionan en `paperpay.blockchains.tf`. El código y los contratos quedan aquí como historia del hackathon.
+
 Paywall para artículos científicos: el lector paga un micropago en USDC sobre Stellar y desbloquea el artículo, sin crear cuenta ni usar tarjeta. Proyecto del track Stellar de Goya Hack 2026, construido con Next.js, Express y Stellar **Testnet**.
 
 - **Demo:** [paperpay.blockchains.tf](https://paperpay.blockchains.tf/), en Stellar testnet y con el contrato de reparto. El sitio original del proyecto sigue en [paperpay.press](https://paperpay.press/) (Vercel), con transferencias directas a la tesorería.
